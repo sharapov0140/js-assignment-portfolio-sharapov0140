@@ -1,0 +1,21 @@
+/* src/styles/Projects.css */
+.projects {
+    padding: 50px;
+}
+
+.project {
+    margin-bottom: 30px;
+}
+
+.project h3 a {
+    text-decoration: none;
+    color: #007BFF;
+}
+
+.project h3 a:hover {
+    text-decoration: underline;
+}
+
+.project p {
+    margin: 5px 0;
+}

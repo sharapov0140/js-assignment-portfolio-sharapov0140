@@ -1,0 +1,18 @@
+/* src/styles/Resume.css */
+.resume {
+    padding: 50px;
+    text-align: center;
+}
+
+.resume a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: #fff;
+    text-decoration: none;
+}
+
+.resume a:hover {
+    background-color: #218838;
+}

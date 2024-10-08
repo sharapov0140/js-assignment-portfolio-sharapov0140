@@ -1,0 +1,13 @@
+/* src/styles/Skills.css */
+.skills {
+    padding: 50px;
+}
+
+.skills ul {
+    list-style: none;
+    columns: 2;
+}
+
+.skills li {
+    margin-bottom: 10px;
+}
